@@ -1,4 +1,4 @@
-# LinkedIn Paylaşım Taslağı — Ödev 8 & 9: ŞefKlip (`repli-qa v2`)
+﻿# LinkedIn Paylaşım Taslağı — Ödev 8 & 9: ŞefKlip (`repli-qa v2`)
 
 **"Generate değil, Decision."**
 
@@ -9,8 +9,9 @@ Dr. Nurettin Şenyer hocamızın **YZM301** dersinde vurguladığı bu ilkeyi **
 - **TDD & CI Kapısı:** 3 zorunlu davranış testi + saldırı/prompt injection testlerinde `%100` güvenli fallback.
 
 Bağlantılar:
-- 🎬 Demo Video: `[YouTube linkini buraya ekle]`
+- 🎬 Demo Video: https://youtu.be/Vgu9c6bnYDc
 - 🌐 Canlı Uygulama: `https://grabesss.github.io/sefklip-repli-qa/`
 - 💻 Kaynak Kod: `https://github.com/Grabesss/sefklip-repli-qa`
+- 🔀 Resmi PR: https://github.com/19ceng/repli-qa-v2/pull/55
 
 #YZM301 #DecisionNotGenerate #SoftwareTesting #TDD #Eval #TypeScript #React

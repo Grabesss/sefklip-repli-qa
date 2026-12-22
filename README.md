@@ -1,11 +1,12 @@
-# ŞefKlip (`repli-qa v2`) — Decision, not Generate
+﻿# ŞefKlip (`repli-qa v2`) — Decision, not Generate
 
 YZM301 — Yazılım Mühendisliği Gerçekleme ve Test **Ödev 8 & 9 (`repli-qa v2`)** kapsamında geliştirilmiş, **mutfak ve bıçak teknikleri** alanında çalışan, **soru anında sıfır metin/video üretimi** yapan katmanlı klip yönlendiricisi.
 
 - **Canlı Uygulama (GitHub Pages):** `https://grabesss.github.io/sefklip-repli-qa/`
 - **GitHub Repo:** `https://github.com/Grabesss/sefklip-repli-qa`
+- **Resmi Ödev 9 PR:** https://github.com/19ceng/repli-qa-v2/pull/55
 - **Eval Raporu:** [eval_report.md](eval_report.md)
-- **Demo Video:** *(yerel kayıt: `demo-video/sefklip-demo.webm`)*
+- **Demo Video:** https://youtu.be/Vgu9c6bnYDc
 
 ## Katalog Damıtma (Distillation)
 `catalog.json` içindeki **21 teknik klibi + 1 güvenli fallback klibi (`FALLBACK_00`)** yalnızca gerçek mutfak tekniklerini (`start_s` / `end_s`, 10–60 sn) ve kısa transkriptlerini içerecek şekilde manuel olarak yapılandırıldı ve etiketlendi. Orijinal videolar indirilmeden YouTube `start`/`end` gömme oynatıcısıyla sunulur.
